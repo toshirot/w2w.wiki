@@ -1,4 +1,5 @@
 
+Azure Supportにいろいろ教えてもらいました***Thanx Azure support**
 
 本手順は IPv4 を割り当てた Azure VM が構築済みであることが前提
 
@@ -45,4 +46,4 @@
 アドレスが変動すると接続ができなくなる恐れがあるため "静的" を、そうでない場合には "動的" を
 選択
 
-***Thanx Azurre support**
+
