@@ -1,5 +1,5 @@
 
-Azure Supportにいろいろ教えてもらいました***Thanx Azure support**
+Azure Supportにほぼほぼ全部教えてもらいました***Thanx Azure support**
 
 本手順は IPv4 を割り当てた Azure VM が構築済みであることが前提
 
