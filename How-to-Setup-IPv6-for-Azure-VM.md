@@ -37,7 +37,8 @@
 4. "パブリック IP アドレス" 下枠に手順 2 で入力したリソース名が表示されていることを確認
 5. "OK" ボタンをクリック
 
-![image](https://user-images.githubusercontent.com/154680/197344870-a07b3123-9c80-4856-8074-162cca7e1151.png)
+![image](https://user-images.githubusercontent.com/154680/197348014-ec9363c3-5971-4629-ab4c-f00ae516a8ef.png)
+
 
 また、"IP 構成の追加" 画面ではプライベート IP アドレスの動的 / 静的を選択することができますが、
 それぞれ、下記の意味合いを持ちます。
